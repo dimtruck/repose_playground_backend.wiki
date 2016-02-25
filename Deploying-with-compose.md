@@ -2,6 +2,7 @@
 
 1. Create a new directory (repose-try)
 2. Clone https://github.com/dimtruck/repose_playground_backend to repose-try/repose_playground_backend
+3. Navigate to repose-try/repose_playground_backend and run sbt docker:publishLocal
 3. Clone https://github.com/rackerlabs/repose_playground to repose-try/repose_playground
 4. Copy repose-try/repose_playground_backend/docker-compose.yaml to repose-try
 5. Run `cd repose-try && docker-compose up -d`
